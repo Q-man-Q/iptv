@@ -1,0 +1,153 @@
+#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
+#EXTINF:-1 tvg-name="Первый канал" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" group-title="Основные",01. Первый канал
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895
+#EXTINF:-1 tvg-name="Россия 1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Основные",02. Россия 1
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 tvg-name="Россия 1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Основные",03. Россия 1 (+2ч Казахстан)
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 tvg-name="Матч ТВ" tvg-logo="https://ngrch.github.io/iptv/logos/match.png" group-title="Основные",04. Матч ТВ
+https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=PcjbkgzSvU1di3dLLdw45Q&e=2096976208
+#EXTINF:-1 tvg-name="НТВ" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Основные",05. НТВ
+https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
+#EXTINF:-1 tvg-name="Россия К" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" group-title="Основные",06. Россия К (Культура)
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-name="Россия 24" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_24.png" group-title="Основные",07. Россия 24
+https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 tvg-name="Карусель" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png" group-title="Основные",08. Карусель
+https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 tvg-name="ОТР" tvg-logo="https://ngrch.github.io/iptv/logos/otr.png" group-title="Основные",09. ОТР
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=LH5S5qEP4JGhP8BL3GY_1g&e=2097192867
+#EXTINF:-1 tvg-name="ТВ Центр" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png" group-title="Основные",10. ТВ Центр
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Спас" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png" group-title="Основные",11. Спас
+https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-name="СТС" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png" group-title="Основные",12. СТС
+https://stream.russian-tv.com/stream?channel=sts
+#EXTINF:-1 tvg-name="ТВ-3" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png" group-title="Основные",13. ТВ-3
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903
+#EXTINF:-1 tvg-name="Пятница!" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png" group-title="Основные",14. Пятница!
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tc88PJWoEwxaJn_Iy8xXNA&e=2097153900
+#EXTINF:-1 tvg-name="Звезда" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png" group-title="Основные",15. Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-name="Мир" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="Основные",16. Мир
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-name="Мир 24" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="Основные",17. Мир 24
+https://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-name="ТНТ" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png" group-title="Основные",18. ТНТ
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024
+#EXTINF:-1 tvg-name="Муз-ТВ" group-title="Основные",19. Муз-ТВ
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=7gQ80EDlmsgXiiGgJ1sUSg&e=2097192877
+#EXTINF:-1 tvg-name="СТС Love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png" group-title="Развлекательные",СТС Love
+https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1 tvg-name="ТНТ4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png" group-title="Развлекательные",ТНТ4
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480
+#EXTINF:-1 tvg-name="Че!" tvg-logo="https://ngrch.github.io/iptv/logos/che.png" group-title="Развлекательные",Че!
+https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=uBjJF5-x2TK6yymp6SiFBA&e=2098530545&scheme=https
+#EXTINF:-1 tvg-name="Суббота!" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png" group-title="Развлекательные",Суббота!
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog
+#EXTINF:-1 tvg-name="Ю" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Развлекательные",Ю
+https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:-1 tvg-name="2x2" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png" group-title="Развлекательные",2x2
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A
+#EXTINF:-1 tvg-name="НТВ Своя игра" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Развлекательные",НТВ Своя игра
+https://cdn-dvr.ntv.ru/svoya_igra/index.m3u8
+#EXTINF:-1 tvg-name="КВН ТВ" group-title="Развлекательные",КВН ТВ
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Москва Доверие" tvg-logo="https://ngrch.github.io/iptv/logos/moskva-doverie.png" group-title="Кино и Сериалы",Москва Доверие
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 tvg-name="Мосфильм. Золотая коллекция" tvg-logo="https://ngrch.github.io/iptv/logos/mosfilm.png" group-title="Кино и Сериалы",Мосфильм. Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-name="Советское кино" tvg-logo="https://ngrch.github.io/iptv/logos/sovetskoe-kino.png" group-title="Кино и Сериалы",Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 tvg-name="Классика Кино" tvg-logo="https://ngrch.github.io/iptv/logos/klassika-kino.png" group-title="Кино и Сериалы",Классика Кино
+https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
+#EXTINF:-1 tvg-name="Смотрим 100% Классика" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Кино и Сериалы",Смотрим 100% Классика
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-name="Смотрим 100% Горького" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Кино и Сериалы",Смотрим 100% Горького
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-name="Дом Кино" tvg-logo="https://ngrch.github.io/iptv/logos/dom_kino.png" group-title="Кино и Сериалы",Дом Кино
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 tvg-name="Победа" tvg-logo="https://ngrch.github.io/iptv/logos/pobeda.png" group-title="Кино и Сериалы",Победа (Военное кино)
+https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 tvg-name="Viju TV1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png" group-title="Кино и Сериалы",Viju TV1000
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:-1 tvg-name="Viju TV1000 Русское" tvg-logo="https://ngrch.github.io/iptv/logos/viju_russkoe.png" group-title="Кино и Сериалы",Viju TV1000 Русское
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 tvg-name="Viju TV1000 Action" tvg-logo="https://ngrch.github.io/iptv/logos/viju_action.png" group-title="Кино и Сериалы",Viju TV1000 Action
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:-1 tvg-name="Киносемья" tvg-logo="https://ngrch.github.io/iptv/logos/kinosemya.png" group-title="Кино и Сериалы",Киносемья
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 tvg-name="Кинопремьера" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png" group-title="Кино и Сериалы",Кинопремьера
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-name="Кинохит" group-title="Кино и Сериалы",Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:-1 tvg-name="Мужское кино" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png" group-title="Кино и Сериалы",Мужское кино
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Наше новое кино" tvg-logo="https://epg.iptvx.one/picons/nashe-novoe-kino.png" group-title="Кино и Сериалы",Наше новое кино
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Кино ТВ" tvg-logo="https://iptvx.one/picons/kino-tv.png" group-title="Кино и Сериалы",Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 tvg-name="НТВ Сериал" tvg-logo="https://ngrch.github.io/iptv/logos/ntv-serial.png" group-title="Кино и Сериалы",НТВ Сериал
+https://cdn.ntv.ru/th_serial/index.m3u8
+#EXTINF:-1 tvg-name="НТВ Хит" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png" group-title="Кино и Сериалы",НТВ Хит
+https://cdn.ntv.ru/th_hit/index.m3u8
+#EXTINF:-1 tvg-name="Следствие вели..." tvg-logo="https://ngrch.github.io/iptv/logos/sledstvie-veli.png" group-title="Кино и Сериалы",Следствие вели...
+https://cdn-dvr.ntv.ru/sledstvie/index.m3u8
+#EXTINF:-1 tvg-name="Пёс" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" group-title="Кино и Сериалы",Пёс (сериал 24/7)
+https://cdn-dvr.ntv.ru/Pes/index.m3u8
+#EXTINF:-1 tvg-name="Скорая помощь" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="Кино и Сериалы",Скорая помощь (сериал 24/7)
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+#EXTINF:-1 tvg-name="Невский" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Кино и Сериалы",Невский (сериал 24/7)
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1 tvg-name="Первый отдел" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Кино и Сериалы",Первый отдел (сериал 24/7)
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+#EXTINF:-1 tvg-name="Шеф" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Кино и Сериалы",Шеф (сериал 24/7)
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
+#EXTINF:-1 tvg-name="Смотрим 100% Сериал" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Кино и Сериалы",Смотрим 100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-name="Кино 70-х" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kino-70-kh.png" group-title="Кино и Сериалы",Кино 70-х (Antenna)
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-name="Кино 80-х" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-kino-80-kh.png" group-title="Кино и Сериалы",Кино 80-х (Antenna)
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-name="Детективы" tvg-logo="https://ngrch.github.io/iptv/logos/antenna-detektivy.png" group-title="Кино и Сериалы",Детективы (Antenna)
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://ngrch.github.io/iptv/logos/discovery.png" group-title="Познавательные",Discovery Channel
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=1QygSKYUXNaXlUrcDpgAsQ&e=2096673974
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-animal-planet.png" group-title="Познавательные",Animal Planet
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=aLK49m8-64FPaLjYBaLTuQ&e=2097192829
+#EXTINF:-1 tvg-name="Viju Nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png" group-title="Познавательные",Viju Nature (Природа)
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:-1 tvg-name="Viju History" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png" group-title="Познавательные",Viju History (История)
+http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+#EXTINF:-1 tvg-name="Viasat Explore HD" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Познавательные",Viasat Explore HD
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+#EXTINF:-1 tvg-name="Охота и Рыбалка" tvg-logo="https://ngrch.github.io/iptv/logos/okhota-i-rybalka.png" group-title="Познавательные",Охота и Рыбалка
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-name="Охотник и Рыболов" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-okhotnik-i-rybolov.png" group-title="Познавательные",Охотник и Рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488
+#EXTINF:-1 tvg-name="Загородная жизнь" tvg-logo="https://ngrch.github.io/iptv/logos/zagorodnaya-zhizn.png" group-title="Познавательные",Загородная жизнь
+http://185.57.68.33/40/index.m3u8
+#EXTINF:-1 tvg-name="Неизвестная Россия" tvg-logo="https://ngrch.github.io/iptv/logos/neizvestnaya-rossiya.png" group-title="Познавательные",Неизвестная Россия
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 tvg-name="Звезда Плюс" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png" group-title="Познавательные",Звезда Плюс
+https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8
+#EXTINF:-1 tvg-name="RTД" tvg-logo="https://ngrch.github.io/iptv/logos/rtd.png" group-title="Познавательные",RTД (Документальные)
+https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
+#EXTINF:-1 tvg-name="Авто 24" tvg-logo="https://ngrch.github.io/iptv/logos/avto-24.png" group-title="Познавательные",Авто 24
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 tvg-name="Joy Cook" tvg-logo="https://ngrch.github.io/iptv/logos/joy-cook.png" group-title="Познавательные",Joy Cook (Кулинария)
+https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
+#EXTINF:-1 tvg-name="Солнце" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png" group-title="Детские",Солнце
+https://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
+#EXTINF:-1 tvg-name="Шансон ТВ" tvg-logo="https://shanson.tv/wp-content/uploads/2025/12/pics.31.png" group-title="Музыка",Шансон ТВ
+https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Страна FM" tvg-logo="https://iptvx.one/picons/radio-strana-fm-tv.png" group-title="Музыка",Страна FM
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="RU.TV" tvg-logo="https://iptvx.one/picons/ru-tv.png" group-title="Музыка",RU.TV
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 tvg-name="Супердискотека 90-х" group-title="Музыка",Супердискотека 90-х
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=ZRNZwWe2g3iBYIhmwRB4Ew&e=2097192879
+#EXTINF:-1 tvg-name="Eurosport 1" tvg-logo="https://ngrch.github.io/iptv/logos/eurosport-1.png" group-title="Спорт",Eurosport 1
+http://178.134.1.158:8081/eurosport/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Футбол 3" tvg-logo="https://ngrch.github.io/iptv/logos/match-football-3.png" group-title="Спорт",Матч! Футбол 3
+http://185.57.68.33/110/index.m3u8
